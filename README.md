@@ -168,7 +168,7 @@ This House Price Prediction project effectively demonstrates how machine learnin
 
 ##Output
 
-
+<img width="979" height="809" alt="Image" src="https://github.com/user-attachments/assets/17fe4b2b-0fc9-4243-abc0-388e71aae9f0" />
 
 
 
