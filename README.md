@@ -74,7 +74,7 @@ House-Price-Prediction/
   Responsible for data preprocessing, feature engineering, and training the Linear Regression model using historical housing data.
 
 * **data (1).csv**
-  The dataset containing historical house sale records with various attributes and prices.
+  The dataset containing historical house sale records with various attributes and prices.I took this data from kaggle.com and filtered it.
 
 * **house_price_model.pkl**
   The serialized trained Linear Regression model used for predictions.
